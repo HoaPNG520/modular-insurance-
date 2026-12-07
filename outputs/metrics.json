@@ -1,0 +1,35 @@
+{
+  "customers": 30000,
+  "bundle_prices_m_vnd": {
+    "Basic": 3.06,
+    "Standard": 5.24,
+    "Premium": 8.28
+  },
+  "share_needing_premium_bundle": 0.781,
+  "share_paying_less_modular": 0.814,
+  "median_saving_m_vnd": 2.25,
+  "median_bundle_price_m_vnd": 8.28,
+  "median_modular_price_m_vnd": 4.89,
+  "median_modules_picked": 4,
+  "loss_ratio_by_design": {
+    "Status quo: bundles, flat price": 0.731,
+    "A. Modules, flat price per module": 0.882,
+    "B. Modules, risk-rated price": 0.724,
+    "C. Modules, risk-rated + inpatient core": 0.725
+  },
+  "segments_k": 5,
+  "recommender_f1": {
+    "Same pack for everyone (popularity)": 0.647,
+    "Segment starter pack (K-Means)": 0.66,
+    "KNN, k=25": 0.712
+  },
+  "recommender_recall": {
+    "Same pack for everyone (popularity)": 0.788,
+    "Segment starter pack (K-Means)": 0.732,
+    "KNN, k=25": 0.831
+  },
+  "avg_premium_design_c_m_vnd": 5.34,
+  "base_breakeven_year": 2,
+  "base_cumulative_profit_y3_bn": 16.57,
+  "stress_cumulative_profit_y3_bn": -4.91
+}
